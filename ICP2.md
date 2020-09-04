@@ -11,6 +11,11 @@ Here are some looks at the page! (No styling, so of course, it's pretty bland).
 ![whiskey!](https://github.com/JimmyBlundell/Web_Lesson2/blob/master/Inclass/My_HTML/How%20to%20Quarantine%20-%20Jimmy%20Style_files/Screen%20Shot%202020-09-04%20at%201.08.28%20AM.png)
 ![dog time!](https://github.com/JimmyBlundell/Web_Lesson2/blob/master/Inclass/My_HTML/How%20to%20Quarantine%20-%20Jimmy%20Style_files/Screen%20Shot%202020-09-04%20at%201.08.39%20AM.png)
 
+And last but not least...
+
+The Youtube video covering it all! It clocks in about 6 minutes, apologies in advance for the extra time. 
+[ICP2 Youtube Video](https://youtu.be/CxOm2I6b2-Y)
+
 
 These are just screenshots, so things look a bit cleaner on the actual page. 
 I included a few pictures that depict my activities, as well as in-depth youtube videoes that go into detail on each of these. No need to explain them here, just watch them at your leisure. Further, I got to flex some CSS skills and made a beautiful (might I say) color grid at the bottom of the web page, as seen in the picture.
