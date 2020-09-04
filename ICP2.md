@@ -25,3 +25,6 @@ Next, we practiced CSS styling by adding some icons and grids to a pre-existing 
 
 This covers it for ICP2! I learned more about CSS and HTML and how they work in conjunction, and look forward to making more delightful web pages in the near future.
 
+Oh yeah, and last but not least, a delicious youtube video that sums this all up! It clocks in at about 6 minutes, so I apologize for taking it a little long.
+[ICP2 Youtube Submission](https://youtu.be/CxOm2I6b2-Y)
+
